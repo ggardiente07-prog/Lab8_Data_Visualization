@@ -1,0 +1,5 @@
+import matplotlib.pyplot as plt
+
+plt.figure(figsize=(10, 6)) plt.hist(df['popularity'], bins=40, color='indianred', edgecolor='darkred')
+plt.title('Distribution of Song Popularity', fontsize=14) plt.xlabel('Popularity Score (0-100)') plt.ylabel('Frequency')
+plt.grid(True, linestyle='--', alpha=0.7) plt.show()
